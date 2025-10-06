@@ -1,0 +1,64 @@
+/* styles.css */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #000000; /* Ensure the background is black */
+  color: #33ff33; /* Fallout green color */
+  font-family: 'Courier New', Courier, monospace; /* Monospaced font for that terminal feel */
+}
+
+canvas {
+  display: block;
+  width: 800px; /* Ensure width */
+  height: 400px; /* Ensure height */
+  background-color: #1b1b1b; /* Slightly lighter dark background for better contrast */
+}
+
+.fallout-terminal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #000000; /* Ensure the background is black for terminal section */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.fallout-terminal h1 {
+  border: 1px solid #33ff33;
+  padding: 20px;
+  text-shadow: 0 0 5px #33ff33;
+}
+
+.app-container {
+  width: 100%;       /* Ensure it's taking up space*/
+  min-height: 600px; /* Prevents collapsing if content is missing or not visible*/
+  background-color: #000000; /* Ensure background is black for app container */
+  color: #33ff33;    /* Ensures text is visible against a black background */
+  border: 2px solid #33ff33;
+}
+
+@media (max-width: 600px) {
+  .app-container {
+      padding: 20px;
+      min-height: 300px; /* Adjust as necessary for mobile views*/
+  }
+}
+
+* {
+  box-sizing: border-box; /* Makes layout calculations often simpler*/
+  margin: 0;
+  padding: 0;
+}
+/*DROPDOWN stuff
+
+
+*/
+
+.dropdown-container {
+  margin: 10px; /* Add some spacing */
+  padding: 5px;
+  background-color: #000000; /* Ensure background matches your theme */
+  border: 1px solid #33ff33;
+}
